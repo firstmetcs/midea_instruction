@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>小天鹅滚筒洗衣机 TG12M86Z · 电子说明书</title>
+<style>
+:root {
+  --primary: #0a6cff;
+  --sidebar-bg: #f7f8fa;
+  --border: #e5e7eb;
+  --text: #1f2329;
+  --text-sub: #646a73;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; color: var(--text); background: #fff; }
+body.drawer-open { overflow: hidden; }
+
+/* 顶栏（仅移动端显示） */
+.topbar { display: flex; align-items: center; gap: 8px; position: fixed; top: 0; left: 0; right: 0; height: 52px; background: #fff; border-bottom: 1px solid var(--border); z-index: 30; padding: 0 12px; }
+.topbar button { border: none; background: none; font-size: 22px; line-height: 1; padding: 8px; cursor: pointer; }
+.topbar-title { font-size: 16px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* 侧边栏 / 抽屉 */
+.sidebar { position: fixed; top: 0; bottom: 0; left: 0; width: 280px; max-width: 84vw; background: var(--sidebar-bg); border-right: 1px solid var(--border); transform: translateX(-100%); transition: transform .25s ease; z-index: 50; overflow-y: auto; padding-top: 52px; }
+.sidebar.open { transform: none; }
+.overlay { position: fixed; inset: 0; background: rgba(0, 0, 0, .4); z-index: 40; opacity: 0; pointer-events: none; transition: opacity .25s; }
+.overlay.show { opacity: 1; pointer-events: auto; }
+
+.product-card { display: flex; align-items: center; gap: 12px; padding: 16px; }
+.product-card img { width: 56px; height: 56px; object-fit: contain; border-radius: 8px; background: #fff; border: 1px solid var(--border); }
+.product-name { font-weight: 600; font-size: 15px; }
+.product-model { font-size: 13px; color: var(--text-sub); }
+
+.nav-section-btn { display: flex; width: 100%; align-items: center; justify-content: space-between; padding: 12px 16px; background: none; border: none; font-size: 15px; cursor: pointer; text-align: left; color: var(--text); font-family: inherit; }
+.nav-section-btn:hover { background: #eceef2; }
+.nav-section-btn .arrow { transition: transform .2s; font-size: 12px; color: var(--text-sub); }
+.nav-section-btn.expanded .arrow { transform: rotate(90deg); }
+.nav-children { display: none; }
+.nav-children.expanded { display: block; }
+.nav-child { padding: 10px 16px 10px 34px; font-size: 14px; color: var(--text-sub); cursor: pointer; border-left: 3px solid transparent; }
+.nav-child:hover { background: #eceef2; }
+.nav-child.active { color: var(--primary); border-left-color: var(--primary); background: #e8f1ff; font-weight: 600; }
+
+/* 内容区 */
+.content { padding: 68px 16px 32px; max-width: 900px; margin: 0 auto; }
+.breadcrumb { font-size: 13px; color: var(--text-sub); margin-bottom: 12px; }
+.media-box { display: flex; justify-content: center; }
+.media-box img.page { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); cursor: zoom-in; box-shadow: 0 2px 12px rgba(0, 0, 0, .08); }
+.media-box video { max-width: 100%; border-radius: 8px; background: #000; }
+.media-error { padding: 48px 24px; text-align: center; color: var(--text-sub); background: var(--sidebar-bg); border: 1px dashed var(--border); border-radius: 8px; width: 100%; }
+
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.pager button { border: 1px solid var(--border); background: #fff; border-radius: 8px; padding: 10px 18px; font-size: 15px; cursor: pointer; min-height: 44px; font-family: inherit; }
+.pager button:hover:not(:disabled) { border-color: var(--primary); color: var(--primary); }
+.pager button:disabled { opacity: .4; cursor: not-allowed; }
+.page-indicator { font-size: 14px; color: var(--text-sub); }
+
+/* lightbox */
+.lightbox { position: fixed; inset: 0; background: rgba(0, 0, 0, .92); z-index: 100; display: flex; align-items: center; justify-content: center; cursor: zoom-out; }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: 96vw; max-height: 96vh; }
+
+/* PC 端 */
+@media (min-width: 768px) {
+  .topbar { display: none; }
+  .layout { display: flex; }
+  .sidebar { position: sticky; top: 0; height: 100vh; flex-shrink: 0; transform: none; padding-top: 0; }
+  .overlay { display: none; }
+  .content { flex: 1; min-width: 0; padding: 24px 32px; }
+}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button id="menuBtn" aria-label="打开目录">☰</button>
+  <span class="topbar-title">小天鹅滚筒洗衣机 TG12M86Z</span>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="product-card">
+      <img id="productImg" alt="产品图">
+      <div>
+        <div class="product-name">小天鹅滚筒洗衣机</div>
+        <div class="product-model">TG12M86Z</div>
+      </div>
+    </div>
+    <nav id="nav"></nav>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+  <main class="content">
+    <div class="breadcrumb" id="breadcrumb"></div>
+    <div class="media-box" id="mediaBox"></div>
+    <div class="pager">
+      <button id="prevBtn">← 上一页</button>
+      <span class="page-indicator" id="pageIndicator"></span>
+      <button id="nextBtn">下一页 →</button>
+    </div>
+  </main>
+</div>
+<div class="lightbox" id="lightbox" hidden>
+  <img id="lightboxImg" alt="">
+</div>
+<script>
+"use strict";
+
+var DATA = {
+  product: { name: "小天鹅滚筒洗衣机", model: "TG12M86Z", image: "产品图.png" },
+  sections: [
+    { name: "产品简介", children: [
+      { name: "产品简介", pages: [
+        { type: "image", src: "01_产品简介/01_产品简介/01_美书 TG12M86Z_01 产品简介.jpg" }
+      ] }
+    ] },
+    { name: "温馨提示", children: [
+      { name: "温馨提示", pages: [
+        { type: "image", src: "02_温馨提示/01_温馨提示/01_美书 TG100V618T_02 温馨提示.jpg" }
+      ] }
+    ] },
+    { name: "快速入门", children: [
+      { name: "快速入门-图文", pages: [
+        { type: "image", src: "03_快速入门/01_快速入门-图文/01_美书 TG12M86Z_02快速入门.jpg" }
+      ] },
+      { name: "洗涤注意事项", pages: [
+        { type: "image", src: "03_快速入门/02_洗涤注意事项/01_美书 TG12M86Z_03 洗涤注意事项.jpg" }
+      ] }
+    ] },
+    { name: "联网指引", children: [
+      { name: "联网指引", pages: [
+        { type: "image", src: "04_联网指引/01_联网指引/01_美书 TG12M86Z_05 联网指引.jpg" }
+      ] }
+    ] },
+    { name: "使用说明", children: [
+      { name: "程序功能介绍", pages: [
+        { type: "image", src: "05_使用说明/01_程序功能介绍/01_美书 TG12M86Z_06 产品简介.jpg" }
+      ] },
+      { name: "特色功能介绍", pages: [
+        { type: "image", src: "05_使用说明/02_特色功能介绍/01_美书 TG12M86Z_07 特色功能介绍.jpg" }
+      ] },
+      { name: "显示图标介绍", pages: [
+        { type: "image", src: "05_使用说明/03_显示图标介绍/01_美书 TG12M86Z_08 显示图标介绍.jpg" }
+      ] },
+      { name: "程序介绍", pages: [
+        { type: "image", src: "05_使用说明/04_程序介绍/01_美书 TG12M86Z_09 程序介绍.jpg" }
+      ] },
+      { name: "洗涤投放建议", pages: [
+        { type: "image", src: "05_使用说明/05_洗涤投放建议/01_美书 TG12M86Z_10 洗涤投放建议.jpg" }
+      ] }
+    ] },
+    { name: "清洁保养", children: [
+      { name: "清洁保养-图文", pages: [
+        { type: "image", src: "06_清洁保养/01_清洁保养-图文/01_美书 TG12M86Z_12 清洁保养.jpg" }
+      ] }
+    ] },
+    { name: "常见问题", children: [
+      { name: "常见问题-图文", pages: [
+        { type: "image", src: "07_常见问题/01_常见问题-图文/01_美书 TG12M86Z_13 常见问题 现象处理.jpg" }
+      ] },
+      { name: "E21报警 排水超时", pages: [
+        { type: "video", src: "07_常见问题/02_E21报警 排水超时/01_7.E21报警 排水超时.mp4" }
+      ] },
+      { name: "Ub报警 不脱水", pages: [
+        { type: "video", src: "07_常见问题/03_Ub报警 不脱水/01_9.Ub报警 不脱水.mp4" }
+      ] },
+      { name: "E30报警 门未关好", pages: [
+        { type: "video", src: "07_常见问题/04_E30报警 门未关好/01_10.E30报警 门未关好.mp4" }
+      ] },
+      { name: "E10报警 进水超时", pages: [
+        { type: "video", src: "07_常见问题/05_E10报警 进水超时/01_11.E10报警 进水超时.mp4" }
+      ] },
+      { name: "紧急开门", pages: [
+        { type: "video", src: "07_常见问题/06_紧急开门/01_5.紧急开门.mp4" }
+      ] }
+    ] }
+  ]
+};
+
+var state = { flat: [], current: 0, openSection: -1 };
+
+function el(id) { return document.getElementById(id); }
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, function (c) {
+    return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+  });
+}
+
+function buildFlat() {
+  DATA.sections.forEach(function (section, si) {
+    (section.children || []).forEach(function (child, ci) {
+      (child.pages || []).forEach(function (page) {
+        state.flat.push({ si: si, ci: ci, page: page });
+      });
+    });
+  });
+}
+
+function renderNav() {
+  var nav = el("nav");
+  DATA.sections.forEach(function (section, si) {
+    var btn = document.createElement("button");
+    btn.className = "nav-section-btn";
+    btn.id = "nav-section-btn-" + si;
+    btn.innerHTML = "<span>" + esc(section.name) + '</span><span class="arrow">▶</span>';
+    btn.addEventListener("click", function () { toggleSection(si); });
+    nav.appendChild(btn);
+
+    var box = document.createElement("div");
+    box.className = "nav-children";
+    box.id = "nav-children-" + si;
+    (section.children || []).forEach(function (child, ci) {
+      var item = document.createElement("div");
+      item.className = "nav-child";
+      item.textContent = child.name;
+      item.dataset.si = si;
+      item.dataset.ci = ci;
+      item.addEventListener("click", function () {
+        var idx = state.flat.findIndex(function (p) {
+          return p.si === si && p.ci === ci;
+        });
+        showPage(idx);
+        closeDrawer();
+      });
+      box.appendChild(item);
+    });
+    nav.appendChild(box);
+  });
+}
+
+function toggleSection(si) {
+  state.openSection = state.openSection === si ? -1 : si;
+  applyNavState();
+}
+
+function applyNavState() {
+  DATA.sections.forEach(function (s, si) {
+    var expanded = state.openSection === si;
+    el("nav-section-btn-" + si).classList.toggle("expanded", expanded);
+    el("nav-children-" + si).classList.toggle("expanded", expanded);
+  });
+  var cur = state.flat[state.current];
+  document.querySelectorAll(".nav-child").forEach(function (item) {
+    var active = cur && +item.dataset.si === cur.si && +item.dataset.ci === cur.ci;
+    item.classList.toggle("active", active);
+  });
+}
+
+function showPage(i) {
+  if (i < 0 || i >= state.flat.length) return;
+  state.current = i;
+  var entry = state.flat[i];
+  var page = entry.page;
+  var section = DATA.sections[entry.si];
+  var child = section.children[entry.ci];
+
+  el("breadcrumb").textContent = section.name + " › " + child.name;
+
+  var box = el("mediaBox");
+  box.innerHTML = "";
+  var src = encodeURI(page.src);
+  var media;
+  if (page.type === "video") {
+    media = document.createElement("video");
+    media.controls = true;
+    media.preload = "metadata";
+    media.playsInline = true;
+  } else {
+    media = document.createElement("img");
+    media.className = "page";
+    media.alt = child.name;
+    media.addEventListener("click", function () { openLightbox(src, child.name); });
+  }
+  media.addEventListener("error", function () {
+    if (media.parentNode !== box) return;
+    box.innerHTML = "";
+    var tip = document.createElement("div");
+    tip.className = "media-error";
+    tip.textContent = "资源加载失败：" + page.src;
+    box.appendChild(tip);
+  });
+  media.src = src;
+  box.appendChild(media);
+
+  el("pageIndicator").textContent = (i + 1) + " / " + state.flat.length;
+  el("prevBtn").disabled = i === 0;
+  el("nextBtn").disabled = i === state.flat.length - 1;
+
+  state.openSection = entry.si;
+  applyNavState();
+
+  if (!el("lightbox").hidden) {
+    if (page.type === "video") closeLightbox();
+    else { el("lightboxImg").src = src; el("lightboxImg").alt = child.name; }
+  }
+  window.scrollTo(0, 0);
+}
+
+function go(delta) { showPage(state.current + delta); }
+
+function openLightbox(src, alt) {
+  var img = el("lightboxImg");
+  img.src = src;
+  img.alt = alt || "";
+  el("lightbox").hidden = false;
+}
+
+function closeLightbox() {
+  el("lightbox").hidden = true;
+  el("lightboxImg").removeAttribute("src");
+}
+
+function closeDrawer() {
+  el("sidebar").classList.remove("open");
+  el("overlay").classList.remove("show");
+  document.body.classList.remove("drawer-open");
+}
+
+function init() {
+  buildFlat();
+  renderNav();
+  el("productImg").src = encodeURI(DATA.product.image);
+  el("prevBtn").addEventListener("click", function () { go(-1); });
+  el("nextBtn").addEventListener("click", function () { go(1); });
+  el("menuBtn").addEventListener("click", function () {
+    el("sidebar").classList.add("open");
+    el("overlay").classList.add("show");
+    document.body.classList.add("drawer-open");
+  });
+  el("overlay").addEventListener("click", closeDrawer);
+  el("lightbox").addEventListener("click", closeLightbox);
+  window.addEventListener("resize", function () {
+    if (window.matchMedia("(min-width: 768px)").matches) closeDrawer();
+  });
+  document.addEventListener("keydown", function (e) {
+    if (e.target && e.target.closest && e.target.closest("video")) return;
+    if (e.key === "Escape") { closeLightbox(); closeDrawer(); }
+    else if (e.key === "ArrowLeft") go(-1);
+    else if (e.key === "ArrowRight") go(1);
+  });
+  showPage(0);
+}
+
+init();
+</script>
+</body>
+</html>

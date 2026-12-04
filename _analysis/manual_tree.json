@@ -1,0 +1,363 @@
+{
+  "product": {
+    "productModel": "TG12M86Z",
+    "brandName": "小天鹅",
+    "categoryName": "滚筒洗衣机",
+    "title": "小天鹅滚筒洗衣机TG12M86Z",
+    "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/01304e3ab19945199bf91b32950d7f66.png"
+  },
+  "sections": [
+    {
+      "id": 108625994207,
+      "name": "产品简介",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567509,
+          "name": "产品简介",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_01 产品简介.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/f83e4031ac41464d9840362aa933287d.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873022
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 108625994213,
+      "name": "温馨提示",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567510,
+          "name": "温馨提示",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG100V618T_02 温馨提示.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/d51c8f09b3ab41bb9d5f86890d9a0dc4.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873024
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 108625994218,
+      "name": "快速入门",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567511,
+          "name": "快速入门-图文",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_02快速入门.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/f3c57564f4364295bfa9a39c2fd890fd.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873026
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567512,
+          "name": "洗涤注意事项",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_03 洗涤注意事项.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/4e64e1bafffa4a53a3e656babf91f9a5.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873028
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 108625994223,
+      "name": "联网指引",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567597,
+          "name": "联网指引",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_05 联网指引.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/34ed6ecdac1946e09d06a7911d5e5ea2.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873030
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 108625994228,
+      "name": "使用说明",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567602,
+          "name": "程序功能介绍",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_06 产品简介.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/2284ef90633c42fc9eccd1cbf17c220b.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873032
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567606,
+          "name": "特色功能介绍",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_07 特色功能介绍.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/b4f680301d6143f3a861b811dffc31c2.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873034
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567610,
+          "name": "显示图标介绍",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_08 显示图标介绍.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/26a248804792433f81c378b4cdc342a7.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873036
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567614,
+          "name": "程序介绍",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_09 程序介绍.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/654f5c9e1ca14d60a3a2bf7c9cd3397a.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873038
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567618,
+          "name": "洗涤投放建议",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": null,
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/fa9cb06125f946acb595d2dc6c39e4be.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873040
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 108625994233,
+      "name": "清洁保养",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567621,
+          "name": "清洁保养-图文",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_12 清洁保养.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/9cad9cc4252a435ab82ebfe8dd627136.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873042
+            }
+          ],
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 108625994237,
+      "name": "常见问题",
+      "subtitle": "",
+      "note": null,
+      "contents": [],
+      "children": [
+        {
+          "id": 108626567625,
+          "name": "常见问题-图文",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "美书 TG12M86Z_13 常见问题 现象处理.jpg",
+              "imageUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/66f0bb02f20b4bd8aab86b7d86bba55e.jpg",
+              "videoUrl": null,
+              "typeId": 1,
+              "sort": 1,
+              "id": 108627873044
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567629,
+          "name": "E21报警 排水超时",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "7.E21报警 排水超时.mp4",
+              "imageUrl": null,
+              "videoUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/a24c355c7266431c8e5f56a52d0451e9.mp4",
+              "typeId": 2,
+              "sort": 1,
+              "id": 108627873046
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567633,
+          "name": "Ub报警 不脱水",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "9.Ub报警 不脱水.mp4",
+              "imageUrl": null,
+              "videoUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/7666e3459e344d37aeedebddfab6ccbe.mp4",
+              "typeId": 2,
+              "sort": 1,
+              "id": 108627873048
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567637,
+          "name": "E30报警 门未关好",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "10.E30报警 门未关好.mp4",
+              "imageUrl": null,
+              "videoUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/f3e23955d35b4e2eb468c3eabf919e50.mp4",
+              "typeId": 2,
+              "sort": 1,
+              "id": 108627873050
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567641,
+          "name": "E10报警 进水超时",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "11.E10报警 进水超时.mp4",
+              "imageUrl": null,
+              "videoUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/40386f56a1b14d9c98503ee38967e773.mp4",
+              "typeId": 2,
+              "sort": 1,
+              "id": 108627873052
+            }
+          ],
+          "children": []
+        },
+        {
+          "id": 108626567645,
+          "name": "紧急开门",
+          "subtitle": "",
+          "note": "",
+          "contents": [
+            {
+              "fileName": "5.紧急开门.mp4",
+              "imageUrl": null,
+              "videoUrl": "https://sales-expedite.midea.com/mcsp-ic-ms/a10c489d2578423da1df3c96011263cf.mp4",
+              "typeId": 2,
+              "sort": 1,
+              "id": 108627873054
+            }
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}
